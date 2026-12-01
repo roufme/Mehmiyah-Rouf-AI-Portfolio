@@ -18,7 +18,7 @@ Instructor: Professor Patricia McManus
 - [Chihuahua or Muffin with a CNN](ComputerVision-ITAI1378/L05-Chihuahua-or-Muffin-CNN/README.md) — CNN classification and experiments.
 - [Object Detection and Segmentation](ComputerVision-ITAI1378/L06-Detection-and-Segmentation/README.md) — YOLO11 and SAM 2 demonstrations.
 
-Project sources are credited in the project READMEs. ChatGPT helped organize the portfolio and draft the READMEs.
+Project sources are credited in the project READMEs.
 
 ## Contact
 
